@@ -1,0 +1,38 @@
+{
+  "file_name": "20260221_183922_Screenshot_2026-02-17_220147.png",
+  "document_type": "Government ID Document",
+  "timestamp": "2026-02-21T18:39:22.416475",
+  "checks": {
+    "ela": {
+      "suspicious": true,
+      "mean_difference": 18.35940416367552,
+      "max_difference": 250.0,
+      "std_deviation": 24.661524396813498,
+      "quadrant_variation": 2.071991406718676,
+      "verdict": "LIKELY EDITED",
+      "confidence": 33.155576086052825,
+      "description": "Detects copy-paste and editing artifacts through compression analysis",
+      "heatmap": "reports/ela_20260221_183922_Screenshot_2026-02-17_220147.png"
+    },
+    "metadata": {
+      "suspicious": true,
+      "flags": [
+        "Suspiciously sparse metadata (possible tampering)"
+      ],
+      "metadata": {},
+      "total_tags": 0,
+      "verdict": "SUSPICIOUS METADATA",
+      "confidence": 25,
+      "description": "Analyzes hidden file information for editing traces"
+    },
+    "copy_move": {
+      "suspicious": true,
+      "duplicate_blocks": 2640,
+      "max_clone_distance": 286.77517326295873,
+      "clone_clusters": 5,
+      "verdict": "CLONING DETECTED",
+      "confidence": 95.0,
+      "description": "Identifies copied and pasted regions within document"
+    },
+    "noise": {
+      "suspicious": 

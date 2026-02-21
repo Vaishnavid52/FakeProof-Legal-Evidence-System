@@ -1,0 +1,27 @@
+{
+  "file_name": "20260219_101601_Screenshot_2026-02-17_220147.png",
+  "document_type": "Government ID Document",
+  "timestamp": "2026-02-19T10:16:01.148318",
+  "checks": {
+    "ela": {
+      "error": "cannot write mode RGBA as JPEG"
+    },
+    "metadata": {
+      "suspicious": true,
+      "flags": [
+        "Suspiciously sparse metadata (possible tampering)"
+      ],
+      "metadata": {},
+      "verdict": "SUSPICIOUS METADATA",
+      "confidence": 25,
+      "description": "Analyzes hidden file information for editing traces"
+    },
+    "copy_move": {
+      "suspicious": true,
+      "duplicate_blocks": 2640,
+      "verdict": "CLONING DETECTED",
+      "confidence": 95.0,
+      "description": "Identifies copied and pasted regions within document"
+    },
+    "noise": {
+      "suspicious": 

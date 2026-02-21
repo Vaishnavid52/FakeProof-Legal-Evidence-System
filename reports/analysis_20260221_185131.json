@@ -1,0 +1,112 @@
+{
+  "file_name": "20260221_185131_Screenshot_2026-02-17_220147.png",
+  "document_type": "Government ID Document",
+  "timestamp": "2026-02-21T18:51:31.514318",
+  "checks": {
+    "ela": {
+      "suspicious": true,
+      "mean_difference": 18.35940416367552,
+      "max_difference": 250.0,
+      "std_deviation": 24.661524396813498,
+      "quadrant_variation": 2.071991406718676,
+      "verdict": "LIKELY EDITED",
+      "confidence": 33.155576086052825,
+      "description": "Detects copy-paste and editing artifacts through compression analysis",
+      "heatmap": "reports/ela_20260221_185131_Screenshot_2026-02-17_220147.png"
+    },
+    "metadata": {
+      "suspicious": true,
+      "flags": [
+        "Suspiciously sparse metadata (possible tampering)"
+      ],
+      "metadata": {},
+      "total_tags": 0,
+      "verdict": "SUSPICIOUS METADATA",
+      "confidence": 25,
+      "description": "Analyzes hidden file information for editing traces"
+    },
+    "copy_move": {
+      "suspicious": true,
+      "duplicate_blocks": 2640,
+      "max_clone_distance": 286.77517326295873,
+      "clone_clusters": 5,
+      "verdict": "CLONING DETECTED",
+      "confidence": 95.0,
+      "description": "Identifies copied and pasted regions within document"
+    },
+    "noise": {
+      "suspicious": "True",
+      "variance_difference": 98.73738650986257,
+      "coefficient_variation": 0.609443432317915,
+      "avg_variance": 162.01238913073792,
+      "verdict": "INCONSISTENT NOISE PATTERN",
+      "confidence": 88.0,
+      "description": "Examines digital noise uniformity across document"
+    },
+    "font": {
+      "suspicious": false,
+      "text_regions": 1,
+      "verdict": "INSUFFICIENT TEXT FOR ANALYSIS",
+      "confidence": 0,
+      "description": "Detects font irregularities and text manipulation"
+    },
+    "photo_splice": {
+      "suspicious": "True",
+      "faces_detected": 1,
+      "quality_difference": 0.0,
+      "edge_density": 0.18619791666666666,
+      "color_difference": 57.445896459215874,
+      "verdict": "PHOTO SPLICING DETECTED",
+      "confidence": 88.0,
+      "description": "Detects replaced or manipulated photos"
+    },
+    "color": {
+      "suspicious": false,
+      "hue_entropy": 4.37552864154312,
+      "saturation_mean": 19.219131371141422,
+      "saturation_std": 30.067392718968783,
+      "color_balance_std": 5.652408704747117,
+      "verdict": "NATURAL COLOR DISTRIBUTION",
+      "confidence": 10.0,
+      "description": "Detects unnatural color patterns from editing"
+    }
+  },
+  "overall_verdict": {
+    "forgery_probability": 78.99733826065268,
+    "status": "LIKELY FORGED",
+    "risk_level": "HIGH",
+    "red_flags": [
+      {
+        "check": "ELA",
+        "verdict": "LIKELY EDITED",
+        "confidence": 33.155576086052825
+      },
+      {
+        "check": "METADATA",
+        "verdict": "SUSPICIOUS METADATA",
+        "confidence": 25
+      },
+      {
+        "check": "COPY_MOVE",
+        "verdict": "CLONING DETECTED",
+        "confidence": 95.0
+      },
+      {
+        "check": "NOISE",
+        "verdict": "INCONSISTENT NOISE PATTERN",
+        "confidence": 88.0
+      },
+      {
+        "check": "PHOTO_SPLICE",
+        "verdict": "PHOTO SPLICING DETECTED",
+        "confidence": 88.0
+      }
+    ],
+    "total_checks": 7,
+    "suspicious_checks": 5,
+    "recommendation": "\ud83d\udeab REJECT EVIDENCE - High probability of forgery detected. Request original document."
+  },
+  "evidence_type": "document",
+  "upload_time": "2026-02-21T18:51:34.605612",
+  "file_size": 60217
+}

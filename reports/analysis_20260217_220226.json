@@ -1,0 +1,47 @@
+{
+  "file_name": "20260217_220226_Fake-Detection-App-Your-Shield-Against-Misinformation.pdf",
+  "document_type": "Unknown",
+  "timestamp": "2026-02-17T22:02:26.595116",
+  "checks": {
+    "ela": {
+      "error": "cannot identify image file 'uploads\\\\20260217_220226_Fake-Detection-App-Your-Shield-Against-Misinformation.pdf'"
+    },
+    "metadata": {
+      "suspicious": true,
+      "flags": [
+        "Suspiciously sparse metadata (possible tampering)"
+      ],
+      "metadata": {},
+      "verdict": "SUSPICIOUS METADATA",
+      "confidence": 25,
+      "description": "Analyzes hidden file information for editing traces"
+    },
+    "copy_move": {
+      "error": "'NoneType' object has no attribute 'shape'"
+    },
+    "noise": {
+      "error": "OpenCV(4.13.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\imgproc\\src\\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'\n"
+    },
+    "font": {
+      "error": "OpenCV(4.13.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\imgproc\\src\\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'\n"
+    }
+  },
+  "overall_verdict": {
+    "forgery_probability": 25.0,
+    "status": "LIKELY AUTHENTIC",
+    "risk_level": "LOW",
+    "red_flags": [
+      {
+        "check": "METADATA",
+        "verdict": "SUSPICIOUS METADATA",
+        "confidence": 25
+      }
+    ],
+    "total_checks": 5,
+    "suspicious_checks": 1,
+    "recommendation": "\u2705 ACCEPTABLE - Document appears authentic. Proceed with standard verification."
+  },
+  "evidence_type": "document",
+  "upload_time": "2026-02-17T22:02:26.632716",
+  "file_size": 852674
+}
